@@ -36,7 +36,7 @@ Sebuah tool *Command Line Interface* (CLI) berbasis Python yang dirancang untuk 
 3. **Kloning Repository:**
    ```bash
    git clone 
-   cd NamaRepoKamu
+   cd FOTO-METADATA
    ```
 
 ---
